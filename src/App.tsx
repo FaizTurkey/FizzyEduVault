@@ -9,6 +9,7 @@ import { PWAInstallPrompt } from './components/PWAInstallPrompt'
 import { useAuth } from './context/AuthContext'
 import { LoginPage } from './components/LoginPage'
 import { WhatsAppFloat } from './components/WhatsAppFloat'
+import ResourceFilterSection from './components/ResourceFilterSection'
 
 
 export default function App() {
@@ -27,6 +28,7 @@ export default function App() {
       <main>
         <Hero />
         <SearchSection />
+        <ResourceFilterSection/>
         <PapersSection />
         <About />
         <Contact />

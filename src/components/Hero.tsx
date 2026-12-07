@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Search, FileStack} from 'lucide-react'
+import { Search, FileStack } from 'lucide-react'
 
 const container = {
   hidden: { opacity: 0 },
@@ -27,17 +27,17 @@ export default function Hero() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Text */}
           <motion.div variants={container} initial="hidden" animate="show">
-            
+
 
             <motion.h1 variants={item} className="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.1] tracking-tight text-balance">
               Your Ultimate{' '}
-              <span className="gradient-text animate-gradient">Previous Year CT's & External Question Paper</span>{' '}
+              <span className="gradient-text animate-gradient">Previous Year CT's Question Papers & Practical Files</span>{' '}
               Library
             </motion.h1>
 
             <motion.p variants={item} className="mt-6 text-lg text-slate-600 dark:text-slate-300 max-w-xl leading-relaxed">
-              Access, search, and download previous year CT's papers for
-              courses—all in one place.
+              Access, search, and download previous year CT's papers, and practical files
+              —all in one place.
             </motion.p>
 
             <motion.div variants={item} className="mt-8 flex flex-wrap gap-4">
